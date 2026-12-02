@@ -1,16 +1,14 @@
 import type { MetadataRoute } from "next";
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://soma-matsuoka-portfolio.vercel.app";
+const SITE_URL = "https://soma-matsuoka-portfolio.vercel.app";
 
+export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: baseUrl,
+      url: SITE_URL,
       lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 1.0,
-      images: [`${baseUrl}/icon.png`],
+      changeFrequency: "monthly",
+      priority: 1,
     },
   ];
 }
-
