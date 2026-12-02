@@ -6,7 +6,7 @@ import NagatsukiProjectDetail from "@/components/NagatsukiProjectDetail";
 import ContactSection from "@/components/ContactSection";
 
 export const metadata: Metadata = {
-  title: "滝学園 長月祭 公式Webアプリ | Soma Matsuoka",
+  title: "滝学園 長月祭2026 公式Webアプリ | Soma Matsuoka",
   description:
     "滝学園 創立100周年記念 文化祭公式アプリ「Next Prologue」の構想・設計から実装・当日運用までの完全ケーススタディ。",
 };

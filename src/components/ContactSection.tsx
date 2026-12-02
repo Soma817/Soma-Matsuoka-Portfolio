@@ -1,6 +1,5 @@
 "use client";
 
-import { useState } from "react";
 import ScrollReveal from "./ScrollReveal";
 
 const SOCIAL_LINKS = [
@@ -59,14 +58,6 @@ const SOCIAL_LINKS = [
 ];
 
 export default function ContactSection() {
-  const [copied, setCopied] = useState(false);
-
-  const copyEmail = () => {
-    navigator.clipboard.writeText("soma.nova817@gmail.com");
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2200);
-  };
-
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
@@ -86,37 +77,11 @@ export default function ContactSection() {
             <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-white">
               Let&apos;s Create <span className="gradient-text">Together</span>
             </h2>
-            <p className="text-zinc-400 text-sm sm:text-base max-w-xl mx-auto leading-relaxed">
-              Webアプリケーション開発、プロジェクトの技術設計、共同開発等、幅広く前向きにお話しさせていただけますと幸いです。
-            </p>
           </div>
         </ScrollReveal>
 
         <ScrollReveal delay={150}>
           <div className="glass-card rounded-3xl p-8 sm:p-12 border border-white/10 max-w-2xl mx-auto space-y-10 shadow-2xl backdrop-blur-2xl">
-            {/* Direct Email with One-Click Copy */}
-            <div className="space-y-4 pb-8 border-b border-white/5 text-center">
-              <div className="text-xs font-mono text-zinc-400 uppercase tracking-widest flex items-center justify-center gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                Direct Email Contact
-              </div>
-              <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
-                <a
-                  href="mailto:soma.nova817@gmail.com"
-                  className="text-lg sm:text-2xl font-bold text-white hover:text-cyan-400 transition-colors break-all"
-                >
-                  soma.nova817@gmail.com
-                </a>
-                <button
-                  onClick={copyEmail}
-                  className="px-3 py-1.5 rounded-lg bg-white/[0.05] hover:bg-white/10 border border-white/10 text-xs font-mono text-zinc-300 transition-all flex items-center gap-1.5 shrink-0 active:scale-95"
-                  title="クリックしてメールアドレスをコピー"
-                >
-                  <span>{copied ? "コピー完了！" : "アドレスをコピー"}</span>
-                  <span className="text-zinc-400">{copied ? "✓" : "📋"}</span>
-                </button>
-              </div>
-            </div>
 
             {/* Social Links Cards */}
             <div className="space-y-4">

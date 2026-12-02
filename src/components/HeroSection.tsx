@@ -35,7 +35,7 @@ export default function HeroSection() {
               <span className="block gradient-text">Matsuoka</span>
             </h1>
             <p className="text-xs sm:text-sm font-mono text-zinc-400 tracking-widest uppercase pt-2">
-              松岡 奏磨 / Full-Stack Web Developer &amp; Tech Lead
+              松岡 奏磨 / Web Engineer &amp; Tech Lead
             </p>
           </div>
         </ScrollReveal>

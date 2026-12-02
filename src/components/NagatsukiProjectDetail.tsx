@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import ScrollReveal from "./ScrollReveal";
 import AnalyticsInfographic from "./AnalyticsInfographic";
+import logo100th from "@/app/logo-100th.svg";
 
 const projectHighlights = [
   {
@@ -102,13 +103,13 @@ export default function NagatsukiProjectDetail() {
               <div className="flex items-start sm:items-center gap-4">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/icon.png"
+                  src={logo100th.src}
                   alt="滝学園100周年ロゴ"
                   className="w-14 h-14 sm:w-16 sm:h-16 object-contain shrink-0 p-1.5 rounded-2xl bg-white/[0.04] border border-white/10 shadow-lg"
                 />
                 <div>
                   <h3 className="text-2xl sm:text-4xl font-black text-white tracking-tight">
-                    滝学園 長月祭 公式Webアプリ
+                    滝学園 長月祭2026 公式Webアプリ
                   </h3>
                   <p className="text-sm sm:text-base text-zinc-300 font-medium mt-1">
                     テーマ: <span className="text-white font-bold">「Next Prologue」</span> — 100年の伝統を受け継ぎ、次の未来へ繋ぐデジタル体験

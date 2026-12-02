@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import ScrollReveal from "./ScrollReveal";
+import logo100th from "@/app/logo-100th.svg";
 
 interface ProjectItem {
   slug: string;
@@ -19,12 +20,12 @@ const projects: ProjectItem[] = [
   {
     slug: "nagatsuki-fes",
     badge: "滝学園 創立100周年記念 文化祭公式アプリ",
-    title: "滝学園 長月祭 公式Webアプリ",
+    title: "滝学園 長月祭2026 公式Webアプリ",
     subtitle: "テーマ: 「Next Prologue」",
     description:
       "React 19 × Vite × PWA による14画面構成の文化祭公式Webアプリ。多段フォールバック設計とGAS連携リアルタイム配信（混雑度投票・緊急お知らせ・落とし物速報など）を備え、7名体制の開発責任者として構想・設計から当日運用まで主導。",
     role: "開発責任者 / 先進技術研究部 部長 (7名体制)",
-    icon: "/icon.png",
+    icon: logo100th.src,
     tags: ["React 19", "Vite", "TypeScript", "PWA", "GAS API", "Tailwind CSS"],
     metrics: [
       { label: "構成画面数", value: "14画面" },
