@@ -651,6 +651,122 @@ export default function NagatsukiProjectDetail() {
                   </p>
                 </div>
                 <AnalyticsInfographic />
+
+                {/* Survey Feedback & Voices (1,396 responses / 227 comments) */}
+                <div className="pt-8 border-t border-white/10 space-y-8">
+                  <div>
+                    <div className="text-xs font-mono font-bold uppercase tracking-[0.2em] text-cyan-400">
+                      User Survey &amp; Feedback Analysis
+                    </div>
+                    <h3 className="mt-2 text-2xl font-black tracking-tight text-white sm:text-3xl">
+                      来場者・生徒アンケート 意見総括
+                    </h3>
+                    <p className="mt-2 max-w-3xl text-xs leading-relaxed text-zinc-400 sm:text-sm">
+                      文化祭後に実施したアンケート（全1,396件の回答・自由記述227件）に寄せられたすべての声を網羅的に分類・整理し、プロダクトの評価と次期に向けた改善課題を抽出しました。
+                    </p>
+                  </div>
+
+                  {/* Positive Voices */}
+                  <div className="rounded-2xl bg-emerald-950/20 border border-emerald-500/20 p-6 space-y-4">
+                    <div className="flex items-center justify-between flex-wrap gap-2">
+                      <h4 className="text-base sm:text-lg font-bold text-emerald-300 flex items-center gap-2">
+                        <span>✨</span> 高評価・ポジティブな意見
+                      </h4>
+                      <span className="text-xs font-mono text-emerald-400/80 bg-emerald-500/10 px-2.5 py-1 rounded-full">
+                        次年度も継続を望む声多数
+                      </span>
+                    </div>
+                    <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 text-xs">
+                      <div className="p-4 rounded-xl bg-white/[0.03] border border-white/5 space-y-1.5">
+                        <div className="font-bold text-white">📱 スマホ最適・携帯性</div>
+                        <p className="text-zinc-400 leading-relaxed">
+                          「紙のようにかさばらず、タブレットより持ち歩きやすい」「紙のパンフレットより情報量が多くて楽しめた」「すぐに見れて助かった」
+                        </p>
+                      </div>
+                      <div className="p-4 rounded-xl bg-white/[0.03] border border-white/5 space-y-1.5">
+                        <div className="font-bold text-white">🔍 機能面の充実</div>
+                        <p className="text-zinc-400 leading-relaxed">
+                          「企画一覧の絞り込み・検索が神」「タイムテーブルとセトリが見れるのが便利」「お気に入り登録やリアルタイム完売状況が役立った」
+                        </p>
+                      </div>
+                      <div className="p-4 rounded-xl bg-white/[0.03] border border-white/5 space-y-1.5">
+                        <div className="font-bold text-white">🎨 デザインと完成度</div>
+                        <p className="text-zinc-400 leading-relaxed">
+                          「サイトが可愛らしくお祭り感がある」「親が感心するほど作り込まれていた」「学生だけでここまで作ったのはすごい」
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Improvement & Issues Grid */}
+                  <div className="space-y-4">
+                    <h4 className="text-base sm:text-lg font-bold text-white flex items-center gap-2">
+                      <span>🛠️</span> 寄せられた課題・改善要望（全論点網羅）
+                    </h4>
+                    <div className="grid md:grid-cols-2 gap-4 text-xs">
+                      {/* 1. Network & Performance */}
+                      <div className="glass rounded-2xl p-5 border border-white/5 space-y-2.5">
+                        <div className="text-rose-400 font-bold uppercase tracking-wider">
+                          1. 通信環境・パフォーマンス・紙媒体併用
+                        </div>
+                        <ul className="space-y-1.5 text-zinc-300 list-disc list-inside leading-relaxed">
+                          <li>校舎内・屋内や人の密集による回線混雑で繋がりにくい・起動が重い</li>
+                          <li>初回読み込み容量の大きさや、タッチ反応・ラグの改善要望</li>
+                          <li>校内Wi-Fiの開放や、希望者向けの紙パンフレット併用を求める声</li>
+                        </ul>
+                      </div>
+
+                      {/* 2. Congestion Poll */}
+                      <div className="glass rounded-2xl p-5 border border-white/5 space-y-2.5">
+                        <div className="text-amber-400 font-bold uppercase tracking-wider">
+                          2. リアルタイム混雑度投票の運用課題
+                        </div>
+                        <ul className="space-y-1.5 text-zinc-300 list-disc list-inside leading-relaxed">
+                          <li>投票数が少なく機能していない・投票しても反映されないバグの指摘</li>
+                          <li>混雑の基準が主観的で分かりにくく、いつ入力された情報か不明</li>
+                          <li>改善案：各企画・クラス担当者が予想待ち時間や整理券状況を更新、午前/午後のリセット、トップや企画一覧からの直接投票導線</li>
+                        </ul>
+                      </div>
+
+                      {/* 3. Map & Navigation */}
+                      <div className="glass rounded-2xl p-5 border border-white/5 space-y-2.5">
+                        <div className="text-cyan-400 font-bold uppercase tracking-wider">
+                          3. 校内マップ・ナビゲーション改善
+                        </div>
+                        <ul className="space-y-1.5 text-zinc-300 list-disc list-inside leading-relaxed">
+                          <li>ピンチ操作での拡大・縮小対応と、スマホでの模擬店アイコン重なり解消</li>
+                          <li>企画詳細からマップの該当場所へ直接飛べる導線・簡易ルート案内・現在地表示</li>
+                          <li>企画ジャンル別アイコン（ホラー・謎解き等）や飲食スペースの明記</li>
+                        </ul>
+                      </div>
+
+                      {/* 4. Content & UI */}
+                      <div className="glass rounded-2xl p-5 border border-white/5 space-y-2.5">
+                        <div className="text-purple-400 font-bold uppercase tracking-wider">
+                          4. 情報設計・機能・UIデザインの洗練
+                        </div>
+                        <ul className="space-y-1.5 text-zinc-300 list-disc list-inside leading-relaxed">
+                          <li>全ステージ横断のタイムテーブル（時間割形式）、中高区別、合唱・有志出演者明記</li>
+                          <li>お気に入りの時間順並び替え・開始前通知、模擬店一覧・商品/外観写真の充実</li>
+                          <li>AI生成感・絵文字・蛍光色の抑制、アレルギー情報の正確性担保、掲載漏れ防止</li>
+                          <li>おすすめ提案や質問できるAIチャットボット導入、ネイティブアプリ化の要望</li>
+                        </ul>
+                      </div>
+
+                      {/* 5. Stamp Rally & Promotion */}
+                      <div className="glass rounded-2xl p-5 border border-white/5 space-y-2.5 md:col-span-2">
+                        <div className="text-blue-400 font-bold uppercase tracking-wider">
+                          5. スタンプラリー・周知・その他運用
+                        </div>
+                        <ul className="space-y-1.5 text-zinc-300 list-disc list-inside leading-relaxed">
+                          <li>スタンプラリーの景品・限定画像等の報酬用意、途中リセットやリンク遷移バグの修正、目的の明確化</li>
+                          <li>事前周知の強化、校内各所へのQRコード掲示、学校公式サイトからの導線確保、生徒会本部案内の強調</li>
+                          <li>公開時期の早期化、落とし物の掲載基準整理、制作過程の透明性向上</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
               </div>
             )}
 
