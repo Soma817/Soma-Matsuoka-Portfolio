@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import HeroSection from "@/components/HeroSection";
 import AboutSection from "@/components/AboutSection";
 import ProjectSection from "@/components/ProjectSection";
+import BlogPreviewSection from "@/components/BlogPreviewSection";
 import ContactSection from "@/components/ContactSection";
 import ScrollProgressBar from "@/components/ScrollProgressBar";
 
@@ -23,6 +24,7 @@ export default function Home() {
         <HeroSection />
         <AboutSection />
         <ProjectSection />
+        <BlogPreviewSection />
         <ContactSection />
       </main>
     </div>
