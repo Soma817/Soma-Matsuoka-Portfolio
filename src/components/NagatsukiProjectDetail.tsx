@@ -493,6 +493,40 @@ export default function NagatsukiProjectDetail() {
             {/* Tab 3: Architecture Diagram & Tech Deep Dive */}
             {activeTab === "architecture" && (
               <div className="space-y-8 text-zinc-300 text-sm leading-relaxed animate-fade-in-up">
+                <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-blue-950/30 via-zinc-950/70 to-purple-950/30 border border-cyan-500/20 space-y-5">
+                  <div>
+                    <div className="text-xs font-mono text-cyan-400 tracking-wider uppercase font-bold">
+                      Technologies Used
+                    </div>
+                    <h4 className="text-xl sm:text-2xl font-black text-white mt-1">
+                      使用技術
+                    </h4>
+                    <p className="text-zinc-400 text-xs sm:text-sm mt-2">
+                      長月祭アプリの設計・開発・運用で使用した主な技術です。
+                    </p>
+                  </div>
+                  <div className="flex flex-wrap gap-2">
+                    {[
+                      "React 19",
+                      "TypeScript",
+                      "Vite",
+                      "Tailwind CSS",
+                      "PWA / Service Worker",
+                      "Google Apps Script",
+                      "Google スプレッドシート",
+                      "LocalStorage",
+                      "Git / GitHub",
+                    ].map((technology) => (
+                      <span
+                        key={technology}
+                        className="px-3 py-1.5 rounded-lg bg-white/[0.05] border border-white/10 text-xs font-mono text-zinc-200"
+                      >
+                        {technology}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
                 {/* Visual Architecture Diagram Box */}
                 <div className="p-6 sm:p-8 rounded-2xl bg-zinc-950/70 border border-cyan-500/20 space-y-6">
                   <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-4">
