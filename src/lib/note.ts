@@ -6,7 +6,7 @@ export type NoteArticle = {
   image?: string;
 };
 
-const RSS_URL = process.env.NOTE_RSS_URL;
+const RSS_URL = process.env.NOTE_RSS_URL ?? "https://note.com/sm_tech_log17/rss";
 
 function decodeXml(value: string) {
   return value
