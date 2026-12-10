@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     shortcut: "/favicon.ico",
   },
   title: {
-    default: "松岡奏磨 / Soma Matsuoka | Portfolio",
+    default: "松岡奏磨 / SOMA MATSUOKA | Portfolio",
     template: "%s | 松岡奏磨 Portfolio",
   },
   description:
