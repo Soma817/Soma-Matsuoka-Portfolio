@@ -1,4 +1,4 @@
-# 松岡 奏磨 (Soma Matsuoka) — Portfolio
+# 松岡 奏磨 (SOMA MATSUOKA) — Portfolio
 
 滝学園 高校2年生・先進技術研究部 部長 松岡奏磨のポートフォリオサイトです。
 

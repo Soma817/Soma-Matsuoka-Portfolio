@@ -112,7 +112,7 @@ export default function AboutSection() {
                   <div className="space-y-1">
                     <h3 className="text-2xl font-black text-white tracking-tight">松岡 奏磨</h3>
                     <p className="text-xs font-mono text-zinc-400">
-                      Soma Matsuoka <span className="text-zinc-500">/ 17 y.o.</span>
+                      SOMA MATSUOKA <span className="text-zinc-500">/ 17 y.o.</span>
                     </p>
                     <span className="inline-block text-[11px] font-mono px-2.5 py-0.5 rounded-full bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">
                       Full-Stack Web &amp; Tech Lead
