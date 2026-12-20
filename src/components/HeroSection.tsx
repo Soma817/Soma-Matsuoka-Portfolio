@@ -66,7 +66,6 @@ export default function HeroSection() {
             >
               <span className="flex items-center gap-2">
                 <span>Contact</span>
-                <span className="text-cyan-400 group-hover:translate-x-0.5 transition-transform">✉</span>
               </span>
             </a>
           </div>
