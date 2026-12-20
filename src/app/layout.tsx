@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   title: {
     default: "松岡奏磨 / SOMA MATSUOKA | Portfolio",
-    template: "%s | 松岡奏磨 Portfolio",
+    template: "%s | 松岡奏磨 / SOMA MATSUOKA",
   },
   description:
     "松岡奏磨（Soma Matsuoka）のポートフォリオ。滝学園 創立100周年記念「長月祭」公式Webアプリの開発責任者・先進技術研究部部長として7名チームを統括。React 19 / Vite / PWA / GAS連携による数千人規模のプロダクトを構築・当日ゼロダウンタイムで完走。",
