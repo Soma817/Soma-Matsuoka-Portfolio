@@ -55,6 +55,32 @@ const SOCIAL_LINKS = [
     ),
     accentHover: "hover:border-blue-500/50 hover:bg-blue-500/10 hover:text-blue-400",
   },
+  {
+    name: "YouTube",
+    handle: "@Soma.M-Log",
+    href: "https://www.youtube.com/@Soma.M-Log",
+    desc: "動画・開発ログの発信",
+    ariaLabel: "松岡奏磨 (SOMA MATSUOKA) の YouTube チャンネル (@Soma.M-Log)",
+    icon: (
+      <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+      </svg>
+    ),
+    accentHover: "hover:border-red-500/50 hover:bg-red-500/10 hover:text-red-400",
+  },
+  {
+    name: "note",
+    handle: "@sm_tech_log17",
+    href: "https://note.com/sm_tech_log17",
+    desc: "記事・制作の振り返り",
+    ariaLabel: "松岡奏磨 (SOMA MATSUOKA) の note アカウント (sm_tech_log17)",
+    icon: (
+      <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M5 3h9.5c3.59 0 5.5 2.09 5.5 5.66V21h-4.5V9.19c0-1.41-.56-2.19-2.06-2.19H9.5V21H5V3z" />
+      </svg>
+    ),
+    accentHover: "hover:border-emerald-400/50 hover:bg-emerald-500/10 hover:text-emerald-300",
+  },
 ];
 
 export default function ContactSection() {
