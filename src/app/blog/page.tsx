@@ -4,7 +4,7 @@ import { getNoteArticles } from "@/lib/note";
 
 export const metadata: Metadata = {
   title: "Blog",
-  description: "SOMA MATSUOKAのnote記事一覧",
+  description: "松岡奏磨 / SOMA MATSUOKAのnote記事一覧",
 };
 
 function formatDate(value: string) {
