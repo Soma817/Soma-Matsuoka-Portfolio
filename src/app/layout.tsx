@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     description:
       "滝学園 創立100周年記念「長月祭」公式WebアプリをReact 19/PWAで構築した開発責任者・松岡奏磨のポートフォリオ。数千人規模の文化祭を支えた技術的ケーススタディ。",
     url: SITE_URL,
-    siteName: "松岡奏磨 Portfolio",
+    siteName: "松岡奏磨 / SOMA MATSUOKA | Portfolio",
     locale: "ja_JP",
     type: "website",
     images: [
@@ -124,7 +124,7 @@ export default function RootLayout({
         "@type": "WebSite",
         "@id": `${SITE_URL}/#website`,
         "url": SITE_URL,
-        "name": "松岡奏磨 ポートフォリオ | 長月祭アプリ開発責任者",
+        "name": "松岡奏磨 / SOMA MATSUOKA | Portfolio",
         "description": "滝学園 創立100周年記念 長月祭 公式Webアプリ（長月祭アプリ）の開発責任者・松岡奏磨のポートフォリオサイト。",
         "publisher": {
           "@id": `${SITE_URL}/#person`
