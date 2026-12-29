@@ -84,7 +84,7 @@ export default function ProjectSection() {
           {projects.map((project, index) => (
             <ScrollReveal key={project.slug} delay={index * 100}>
               <Link
-                href={`/projects/${project.slug}`}
+                href={`/${project.slug}`}
                 className="group block editorial-card p-7 sm:p-10 lg:p-12 relative overflow-hidden hover:-translate-y-1"
               >
                 {/* Ambient glow */}
