@@ -6,6 +6,7 @@ import logo100th from "@/app/logo-100th.svg";
 
 interface ProjectItem {
   slug: string;
+  index: string;
   badge: string;
   title: string;
   subtitle: string;
@@ -19,11 +20,12 @@ interface ProjectItem {
 const projects: ProjectItem[] = [
   {
     slug: "nagatsuki-fes",
+    index: "01",
     badge: "滝学園 創立100周年記念 文化祭公式アプリ",
     title: "滝学園 長月祭2026 公式Webアプリ",
     subtitle: "テーマ: 「Next Prologue」",
     description:
-      "React 19 × Vite × PWA による14画面構成の文化祭公式Webアプリ。多段フォールバック設計とGAS連携リアルタイム配信（混雑度投票・緊急お知らせ・落とし物速報など）を備え、7名体制の開発責任者として構想・設計から当日運用まで主導。",
+      "React 19 × Vite × PWA による14画面構成の文化祭公式Webアプリ。混雑度投票・緊急お知らせ・落とし物速報などのGAS連携リアルタイム配信と、回線不安定時に備えたフォールバック設計を実装。7名体制の開発責任者として設計から当日運用まで統括。",
     role: "開発責任者 / 先進技術研究部 部長 (7名体制)",
     icon: logo100th.src,
     tags: ["React 19", "Vite", "TypeScript", "PWA", "GAS API", "Tailwind CSS"],
@@ -37,86 +39,118 @@ const projects: ProjectItem[] = [
 
 export default function ProjectSection() {
   return (
-    <section id="project" className="relative py-32 px-6">
-      <div className="max-w-6xl mx-auto space-y-16">
+    <section
+      id="project"
+      className="relative py-28 sm:py-36 px-6 sm:px-10 lg:px-14 border-t border-white/[0.06] overflow-hidden"
+    >
+      {/* Decorative background index number */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none select-none absolute left-4 sm:left-8 lg:left-12 top-10 sm:top-14 text-[8rem] sm:text-[12rem] lg:text-[16rem] font-black leading-none tracking-tighter text-white/[0.025] z-0"
+      >
+        02
+      </div>
+
+      <div className="relative z-10 max-w-[1440px] mx-auto space-y-14">
         {/* Section Header */}
         <ScrollReveal>
-          <div className="flex items-center gap-4">
-            <span className="text-xs font-mono text-cyan-400 tracking-widest font-bold">
-              02
-            </span>
-            <h2 className="text-3xl sm:text-5xl font-black tracking-tight">
-              Featured <span className="gradient-text">Projects</span>
-            </h2>
-            <div className="flex-1 h-px bg-gradient-to-r from-cyan-500/20 via-white/10 to-transparent" />
+          <div className="space-y-5">
+            <div className="inline-flex items-center gap-4 text-[11px] sm:text-xs font-mono tracking-[0.22em] text-zinc-400 uppercase">
+              <span
+                aria-hidden="true"
+                className="h-px w-8 sm:w-10 bg-gradient-to-r from-blue-500 via-indigo-400 to-cyan-400"
+              />
+              <span className="text-cyan-400 font-bold">02</span>
+              <span>Selected Works</span>
+            </div>
+            <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+              <h2 className="font-black uppercase leading-[0.92] tracking-[-0.035em] text-[clamp(2.6rem,6.5vw,5.4rem)]">
+                <span className="text-white">Featured </span>
+                <span className="text-outline">Projects</span>
+                <span
+                  aria-hidden="true"
+                  className="inline-block ml-2 w-[clamp(0.45rem,1vw,0.95rem)] h-[clamp(0.45rem,1vw,0.95rem)] rounded-[3px] bg-gradient-to-br from-blue-500 via-indigo-500 to-cyan-400 align-baseline"
+                />
+              </h2>
+              <p className="text-zinc-400 text-sm sm:text-[15px] max-w-md leading-relaxed font-light lg:text-right">
+                設計から実装・運用まで手掛けた主なプロジェクト。各カードから詳細なケーススタディをご覧いただけます。
+              </p>
+            </div>
           </div>
-          <p className="text-zinc-400 text-sm sm:text-base mt-3 max-w-2xl leading-relaxed">
-            構想・設計から実装・運用まで手掛けた主なプロジェクト一覧です。各カードをタップすると詳細なケーススタディをご覧いただけます。
-          </p>
         </ScrollReveal>
 
-        {/* Project Cards Grid */}
+        {/* Project Cards */}
         <div className="grid grid-cols-1 gap-8">
           {projects.map((project, index) => (
             <ScrollReveal key={project.slug} delay={index * 100}>
               <Link
                 href={`/projects/${project.slug}`}
-                className="group block glass-card rounded-3xl p-6 sm:p-10 border border-white/10 hover:border-cyan-400/40 relative overflow-hidden shadow-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-cyan-500/10"
+                className="group block editorial-card p-7 sm:p-10 lg:p-12 relative overflow-hidden hover:-translate-y-1"
               >
-                {/* Background glow */}
-                <div className="absolute top-0 right-0 w-[400px] h-[400px] bg-gradient-to-bl from-blue-600/15 via-purple-600/10 to-transparent rounded-full blur-3xl pointer-events-none group-hover:from-cyan-500/20 transition-colors duration-300" />
+                {/* Ambient glow */}
+                <div className="absolute -top-24 -right-24 w-[420px] h-[420px] bg-gradient-to-bl from-blue-600/15 via-indigo-600/10 to-transparent rounded-full blur-3xl pointer-events-none opacity-70 group-hover:opacity-100 transition-opacity duration-500" />
 
-                <div className="relative z-10 space-y-6">
-                  {/* Top Meta */}
+                <div className="relative z-10 space-y-8">
+                  {/* Top Bar */}
                   <div className="flex flex-wrap items-center justify-between gap-3">
-                    <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-400/20 text-blue-300 text-xs font-semibold">
-                      <span className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse" />
-                      {project.badge}
+                    <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-400/20 text-blue-300 text-xs font-medium">
+                      <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse" />
+                      <span>{project.badge}</span>
                     </div>
-                    <div className="text-xs font-mono text-zinc-400 bg-white/[0.03] px-3 py-1 rounded-full border border-white/5">
+                    <div className="text-xs font-mono text-zinc-400 px-3 py-1 rounded-full bg-white/[0.03] border border-white/[0.06]">
                       {project.role}
                     </div>
                   </div>
 
-                  {/* Main Info */}
-                  <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
-                    <div className="flex items-start sm:items-center gap-4">
+                  {/* Main Row */}
+                  <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+                    <div className="flex flex-col sm:flex-row sm:items-center gap-5">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={project.icon}
                         alt={project.title}
-                        className="w-14 h-14 sm:w-16 sm:h-16 object-contain shrink-0 p-1.5 rounded-2xl bg-white/[0.04] border border-white/10 shadow-lg"
+                        className="w-16 h-16 sm:w-20 sm:h-20 object-contain shrink-0 p-2 rounded-2xl bg-white/[0.04] border border-white/10 shadow-lg"
                       />
-                      <div>
-                        <h3 className="text-2xl sm:text-3xl font-black text-white tracking-tight group-hover:text-cyan-300 transition-colors">
+                      <div className="space-y-1.5">
+                        <h3 className="text-2xl sm:text-4xl font-black text-white tracking-tight group-hover:text-cyan-300 transition-colors">
                           {project.title}
                         </h3>
-                        <p className="text-sm text-zinc-300 font-medium mt-1">
+                        <p className="text-sm sm:text-base text-zinc-400 font-medium">
                           {project.subtitle}
                         </p>
                       </div>
                     </div>
 
-                    <div className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/[0.05] border border-white/10 group-hover:bg-cyan-500/20 group-hover:border-cyan-400/40 text-sm font-bold text-white transition-all shrink-0 self-start md:self-center">
+                    <span className="inline-flex items-center gap-4 px-6 py-3.5 rounded-xl bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 text-white font-semibold text-sm transition-all duration-300 group-hover:shadow-[0_0_32px_rgba(99,102,241,0.45)] self-start lg:self-center shrink-0">
                       <span>詳細を見る</span>
-                      <span className="group-hover:translate-x-1 transition-transform">→</span>
-                    </div>
+                      <span
+                        aria-hidden="true"
+                        className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                      >
+                        ↗
+                      </span>
+                    </span>
                   </div>
 
                   {/* Description */}
-                  <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-4xl">
+                  <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-4xl font-light">
                     {project.description}
                   </p>
 
-                  {/* Metrics & Tech Tags */}
-                  <div className="pt-4 border-t border-white/5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-                    <div className="flex flex-wrap items-center gap-4 sm:gap-6">
+                  {/* Metrics & Tech Stack */}
+                  <div className="pt-6 border-t border-white/[0.07] flex flex-col xl:flex-row xl:items-center justify-between gap-6">
+                    <div className="flex flex-wrap items-center gap-3">
                       {project.metrics.map((metric) => (
-                        <div key={metric.label} className="flex items-baseline gap-2">
-                          <span className="text-xs text-zinc-500">{metric.label}:</span>
-                          <span className="text-sm font-bold text-cyan-400 font-mono">
+                        <div
+                          key={metric.label}
+                          className="px-4 py-2.5 rounded-xl bg-white/[0.025] border border-white/[0.06]"
+                        >
+                          <div className="text-[10px] font-mono tracking-[0.12em] uppercase text-zinc-500">
+                            {metric.label}
+                          </div>
+                          <div className="text-sm font-bold text-cyan-400 font-mono mt-0.5">
                             {metric.value}
-                          </span>
+                          </div>
                         </div>
                       ))}
                     </div>
@@ -125,7 +159,7 @@ export default function ProjectSection() {
                       {project.tags.map((tag) => (
                         <span
                           key={tag}
-                          className="px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/10 text-xs font-mono text-zinc-300"
+                          className="px-3 py-1 rounded-lg bg-white/[0.03] border border-white/[0.08] text-xs font-mono text-zinc-300"
                         >
                           {tag}
                         </span>
