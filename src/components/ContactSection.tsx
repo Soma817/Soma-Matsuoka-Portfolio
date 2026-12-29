@@ -149,9 +149,6 @@ export default function ContactSection() {
                   <div className="text-xs font-mono text-zinc-400 truncate mt-0.5">
                     {item.handle}
                   </div>
-                  <div className="text-[11px] text-zinc-500 mt-1 font-light">
-                    {item.desc}
-                  </div>
                 </div>
               </a>
             ))}
