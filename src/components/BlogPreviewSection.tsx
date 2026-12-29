@@ -8,7 +8,7 @@ export default async function BlogPreviewSection() {
   return (
     <section
       id="blog"
-      className="relative px-6 sm:px-10 lg:px-14 py-28 sm:py-36 border-t border-white/[0.06] overflow-hidden"
+      className="relative px-6 sm:px-10 lg:px-14 py-14 sm:py-16 border-t border-white/[0.06] overflow-hidden"
     >
       {/* Decorative background index number */}
       <div
@@ -18,7 +18,7 @@ export default async function BlogPreviewSection() {
         03
       </div>
 
-      <div className="relative z-10 mx-auto max-w-[1440px] space-y-14">
+      <div className="relative z-10 mx-auto max-w-[1440px] space-y-7">
         <ScrollReveal>
           <div className="space-y-5">
             <div className="inline-flex items-center gap-4 text-[11px] sm:text-xs font-mono tracking-[0.22em] text-zinc-400 uppercase">

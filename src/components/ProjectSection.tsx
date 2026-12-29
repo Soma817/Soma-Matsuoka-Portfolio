@@ -41,7 +41,7 @@ export default function ProjectSection() {
   return (
     <section
       id="project"
-      className="relative py-28 sm:py-36 px-6 sm:px-10 lg:px-14 border-t border-white/[0.06] overflow-hidden"
+      className="relative py-14 sm:py-16 px-6 sm:px-10 lg:px-14 border-t border-white/[0.06] overflow-hidden"
     >
       {/* Decorative background index number */}
       <div
@@ -51,7 +51,7 @@ export default function ProjectSection() {
         02
       </div>
 
-      <div className="relative z-10 max-w-[1440px] mx-auto space-y-14">
+      <div className="relative z-10 max-w-[1440px] mx-auto space-y-7">
         {/* Section Header */}
         <ScrollReveal>
           <div className="space-y-5">

@@ -77,7 +77,7 @@ export default function AboutSection() {
   return (
     <section
       id="about"
-      className="relative py-28 sm:py-36 px-6 sm:px-10 lg:px-14 border-t border-white/[0.06] overflow-hidden"
+      className="relative py-14 sm:py-16 px-6 sm:px-10 lg:px-14 border-t border-white/[0.06] overflow-hidden"
     >
       {/* Decorative background index number */}
       <div
@@ -87,7 +87,7 @@ export default function AboutSection() {
         01
       </div>
 
-      <div className="relative z-10 max-w-[1440px] mx-auto space-y-24">
+      <div className="relative z-10 max-w-[1440px] mx-auto space-y-10">
         {/* Section Header */}
         <ScrollReveal>
           <div className="space-y-5">
@@ -231,7 +231,7 @@ export default function AboutSection() {
         </div>
 
         {/* Timeline: Journey & Growth */}
-        <div className="space-y-10 pt-10 border-t border-white/[0.06]">
+        <div className="space-y-6 pt-6 border-t border-white/[0.06]">
           <ScrollReveal>
             <div className="flex flex-wrap items-end justify-between gap-4">
               <div className="space-y-1.5">

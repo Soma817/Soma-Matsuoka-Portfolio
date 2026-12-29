@@ -112,7 +112,7 @@ export default function RootLayout({
         "@id": `${SITE_URL}/#person`,
         "name": "松岡 奏磨",
         "alternateName": ["SOMA MATSUOKA", "松岡奏磨"],
-        "jobTitle": "Web Application Developer / 先進技術研究部 部長",
+        "jobTitle": "Web Application Engineer / 先進技術研究部 部長",
         "description": "滝学園 創立100周年記念「長月祭」公式Webアプリ（長月祭アプリ）の開発責任者。",
         "url": SITE_URL,
         "sameAs": [

@@ -91,7 +91,7 @@ export default function ContactSection() {
   return (
     <section
       id="contact"
-      className="relative py-28 sm:py-36 px-6 sm:px-10 lg:px-14 border-t border-white/[0.06] overflow-hidden"
+      className="relative py-14 sm:py-16 px-6 sm:px-10 lg:px-14 border-t border-white/[0.06] overflow-hidden"
     >
       {/* Background Glow */}
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[780px] h-[380px] bg-gradient-to-t from-purple-600/15 via-blue-600/10 to-transparent rounded-full blur-[150px] pointer-events-none" />
@@ -104,7 +104,7 @@ export default function ContactSection() {
         04
       </div>
 
-      <div className="max-w-[1440px] mx-auto space-y-14 relative z-10">
+      <div className="max-w-[1440px] mx-auto space-y-7 relative z-10">
         <ScrollReveal>
           <div className="space-y-5">
             <div className="inline-flex items-center gap-4 text-[11px] sm:text-xs font-mono tracking-[0.22em] text-zinc-400 uppercase">
