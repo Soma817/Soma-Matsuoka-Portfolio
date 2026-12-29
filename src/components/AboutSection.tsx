@@ -87,9 +87,6 @@ export default function AboutSection() {
                   className="inline-block ml-2 w-[clamp(0.45rem,1vw,0.95rem)] h-[clamp(0.45rem,1vw,0.95rem)] rounded-[3px] bg-gradient-to-br from-blue-500 via-indigo-500 to-cyan-400 align-baseline"
                 />
               </h2>
-              <p className="text-zinc-400 text-sm sm:text-[15px] max-w-md leading-relaxed font-light lg:text-right">
-                これまでの活動と、開発において大切にしている考え方。
-              </p>
             </div>
           </div>
         </ScrollReveal>
@@ -118,7 +115,7 @@ export default function AboutSection() {
                       Soma Matsuoka <span className="text-zinc-600">/ 17 y.o.</span>
                     </p>
                     <span className="inline-block text-[11px] font-mono px-2.5 py-0.5 rounded-full bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">
-                      Full-Stack Web &amp; Tech Lead
+                      Web Engineer
                     </span>
                   </div>
                 </div>

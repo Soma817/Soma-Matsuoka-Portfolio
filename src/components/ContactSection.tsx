@@ -7,7 +7,6 @@ const SOCIAL_LINKS = [
     name: "GitHub",
     handle: "@Soma817",
     href: "https://github.com/Soma817",
-    desc: "オープンソース活動 & リポジトリ",
     ariaLabel: "松岡奏磨 (SOMA MATSUOKA) の GitHub プロフィール (@Soma817)",
     icon: (
       <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -20,7 +19,6 @@ const SOCIAL_LINKS = [
     name: "X (Twitter)",
     handle: "@sm_tech_log17",
     href: "https://x.com/sm_tech_log17",
-    desc: "技術ログ・日々の学びの発信",
     ariaLabel: "松岡奏磨 (SOMA MATSUOKA) の X (Twitter) アカウント (@sm_tech_log17)",
     icon: (
       <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -33,7 +31,6 @@ const SOCIAL_LINKS = [
     name: "Instagram",
     handle: "@sm.tech_log17",
     href: "https://www.instagram.com/sm.tech_log17",
-    desc: "制作風景 & カルチャー",
     ariaLabel: "松岡奏磨 (SOMA MATSUOKA) の Instagram アカウント (@sm.tech_log17)",
     icon: (
       <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -46,7 +43,6 @@ const SOCIAL_LINKS = [
     name: "LinkedIn",
     handle: "soma-matsuoka",
     href: "https://www.linkedin.com/in/soma-matsuoka",
-    desc: "プロフェッショナルネットワーク",
     ariaLabel: "松岡奏磨 (SOMA MATSUOKA) の LinkedIn プロフィール",
     icon: (
       <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -59,7 +55,6 @@ const SOCIAL_LINKS = [
     name: "YouTube",
     handle: "@Soma.M-Log",
     href: "https://www.youtube.com/@Soma.M-Log",
-    desc: "動画・開発ログの発信",
     ariaLabel: "松岡奏磨 (SOMA MATSUOKA) の YouTube チャンネル (@Soma.M-Log)",
     icon: (
       <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -72,7 +67,6 @@ const SOCIAL_LINKS = [
     name: "note",
     handle: "@sm_tech_log17",
     href: "https://note.com/sm_tech_log17",
-    desc: "記事・制作の振り返り",
     ariaLabel: "松岡奏磨 (SOMA MATSUOKA) の note アカウント (sm_tech_log17)",
     icon: (
       <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
