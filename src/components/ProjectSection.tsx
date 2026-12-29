@@ -46,7 +46,7 @@ export default function ProjectSection() {
       {/* Decorative background index number */}
       <div
         aria-hidden="true"
-        className="pointer-events-none select-none absolute left-4 sm:left-8 lg:left-12 top-10 sm:top-14 text-[8rem] sm:text-[12rem] lg:text-[16rem] font-black leading-none tracking-tighter text-white/[0.025] z-0"
+        className="pointer-events-none select-none absolute left-4 sm:left-8 lg:left-12 top-10 sm:top-14 text-[8rem] sm:text-[12rem] lg:text-[16rem] font-black leading-none tracking-tighter text-white/[0.06] z-0"
       >
         02
       </div>
