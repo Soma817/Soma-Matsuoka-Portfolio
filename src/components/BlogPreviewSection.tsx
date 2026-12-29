@@ -1,22 +1,6 @@
 import Link from "next/link";
 import ScrollReveal from "./ScrollReveal";
-import { getNoteArticles } from "@/lib/note";
-
-function formatDate(value: string) {
-  if (!value) return "";
-  const date = new Date(value);
-  return Number.isNaN(date.getTime())
-    ? value
-    : new Intl.DateTimeFormat("ja-JP", {
-        year: "numeric",
-        month: "long",
-        day: "numeric",
-      }).format(date);
-}
-
-function stripHtml(value: string) {
-  return value.replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim();
-}
+import { formatNoteDate, getNoteArticles, stripHtml } from "@/lib/note";
 
 export default async function BlogPreviewSection() {
   const articles = (await getNoteArticles()).slice(0, 3);
@@ -47,7 +31,7 @@ export default async function BlogPreviewSection() {
                   rel="noreferrer"
                   className="glass-card group flex h-full flex-col rounded-2xl p-6 transition-transform duration-300 hover:-translate-y-1"
                 >
-                  <p className="text-xs text-zinc-500">{formatDate(article.pubDate)}</p>
+                  <p className="text-xs text-zinc-500">{formatNoteDate(article.pubDate)}</p>
                   <h3 className="mt-3 line-clamp-2 text-lg font-bold leading-8 text-white transition-colors group-hover:text-cyan-300">
                     {article.title}
                   </h3>

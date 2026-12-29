@@ -262,12 +262,12 @@ function TrafficLineChart({
 // ─── Donut chart (pure SVG) ───────────────────────────────────────────────────
 function DonutChart({ segments }: { segments: { label: string; value: number; color: string }[] }) {
   const R = 52, r = 30, cx = 70, cy = 70;
-  let cumulative = 0;
 
-  const arcs = segments.map((seg) => {
-    const start = (cumulative / 100) * Math.PI * 2 - Math.PI / 2;
-    cumulative += seg.value;
-    const end = (cumulative / 100) * Math.PI * 2 - Math.PI / 2;
+  const arcs = segments.map((seg, i) => {
+    const startVal = segments.slice(0, i).reduce((sum, s) => sum + s.value, 0);
+    const endVal = startVal + seg.value;
+    const start = (startVal / 100) * Math.PI * 2 - Math.PI / 2;
+    const end = (endVal / 100) * Math.PI * 2 - Math.PI / 2;
     const largeArc = seg.value > 50 ? 1 : 0;
     const x1 = cx + R * Math.cos(start);
     const y1 = cy + R * Math.sin(start);
@@ -305,13 +305,12 @@ function DonutChart({ segments }: { segments: { label: string; value: number; co
 function ScreenPieChart({ screens }: { screens: typeof topScreens }) {
   const cx = 90, cy = 90, R = 70, r = 44;
   const total = screens.reduce((s, x) => s + x.views, 0);
-  let cumAngle = -Math.PI / 2; // start from top
 
-  const slices = screens.map((s) => {
+  const slices = screens.map((s, i) => {
+    const priorViews = screens.slice(0, i).reduce((sum, x) => sum + x.views, 0);
+    const startA = -Math.PI / 2 + (priorViews / total) * Math.PI * 2;
     const sweep = (s.views / total) * Math.PI * 2;
-    const startA = cumAngle;
-    const endA = cumAngle + sweep;
-    cumAngle = endA;
+    const endA = startA + sweep;
 
     const largeArc = sweep > Math.PI ? 1 : 0;
 

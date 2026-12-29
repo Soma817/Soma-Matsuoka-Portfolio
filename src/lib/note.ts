@@ -24,6 +24,22 @@ function getTag(item: string, tag: string) {
   return match ? decodeXml(match[1]) : "";
 }
 
+export function formatNoteDate(value: string) {
+  if (!value) return "";
+  const date = new Date(value);
+  return Number.isNaN(date.getTime())
+    ? value
+    : new Intl.DateTimeFormat("ja-JP", {
+        year: "numeric",
+        month: "long",
+        day: "numeric",
+      }).format(date);
+}
+
+export function stripHtml(value: string) {
+  return value.replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim();
+}
+
 export async function getNoteArticles(): Promise<NoteArticle[]> {
   if (!RSS_URL) return [];
 
