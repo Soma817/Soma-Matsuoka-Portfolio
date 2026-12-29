@@ -41,7 +41,7 @@ const SOCIAL_LINKS = [
   },
   {
     name: "LinkedIn",
-    handle: "soma-matsuoka",
+    handle: "@SOMA MATSUOKA",
     href: "https://www.linkedin.com/in/soma-matsuoka",
     ariaLabel: "松岡奏磨 (SOMA MATSUOKA) の LinkedIn プロフィール",
     icon: (

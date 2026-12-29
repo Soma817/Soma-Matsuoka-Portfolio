@@ -19,7 +19,7 @@ interface ProjectItem {
 
 const projects: ProjectItem[] = [
   {
-    slug: "nagatsuki-fes",
+    slug: "26nagatsuki-fes",
     index: "01",
     badge: "滝学園 創立100周年記念 文化祭公式アプリ",
     title: "滝学園 長月祭2026 公式Webアプリ",

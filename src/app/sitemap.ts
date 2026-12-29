@@ -10,7 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     {
-      url: `${SITE_URL}/projects/nagatsuki-fes`,
+      url: `${SITE_URL}/projects/26nagatsuki-fes`,
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.8,
