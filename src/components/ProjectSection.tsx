@@ -41,7 +41,7 @@ export default function ProjectSection() {
   return (
     <section
       id="project"
-      className="relative py-14 sm:py-16 px-6 sm:px-10 lg:px-14 border-t border-white/[0.06] overflow-hidden"
+      className="relative py-20 sm:py-24 px-6 sm:px-10 lg:px-14 border-t border-white/[0.06] overflow-hidden"
     >
       {/* Decorative background index number */}
       <div

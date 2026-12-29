@@ -47,20 +47,21 @@ export default function HeroSection() {
         <ScrollReveal delay={200}>
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 lg:gap-12 pt-4">
             <div className="max-w-lg space-y-4">
-              <p className="text-lg sm:text-xl md:text-2xl font-bold text-white tracking-tight">
-                アイデアを、使われ続ける体験へ。
+              <p className="text-xl sm:text-2xl md:text-[28px] font-black tracking-[-0.03em] leading-tight text-white">
+                Turn ideas into{" "}
+                <span className="gradient-text">real experiences.</span>
               </p>
-              <p className="text-sm sm:text-[15px] text-zinc-400 leading-relaxed font-light">
-                UI設計から裏側の実装まで。使う人とチームに向き合い、目的に届くWebアプリをつくります。
+              <p className="text-[15px] sm:text-base text-zinc-300 leading-relaxed font-normal tracking-tight">
+                アイデアを、生きた体験に。
               </p>
             </div>
 
             <div className="flex flex-wrap items-center gap-3 sm:gap-4">
               <a
                 href="#project"
-                className="group inline-flex items-center justify-between gap-8 min-w-[210px] px-6 py-4 bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 text-white font-semibold text-sm transition-all duration-300 hover:shadow-[0_0_35px_rgba(99,102,241,0.45)] hover:translate-y-[-1px] active:scale-[0.98]"
+                className="group inline-flex items-center justify-between gap-7 min-w-[180px] px-6 py-3.5 rounded-xl bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 text-white font-semibold text-sm shadow-[inset_0_1px_0_rgba(255,255,255,0.22),0_10px_30px_-10px_rgba(99,102,241,0.5)] transition-all duration-300 hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.3),0_14px_38px_-8px_rgba(99,102,241,0.65)] hover:-translate-y-0.5 active:scale-[0.98]"
               >
-                <span>プロジェクトを見る</span>
+                <span>Projects</span>
                 <span
                   aria-hidden="true"
                   className="text-base leading-none transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5"
@@ -70,7 +71,7 @@ export default function HeroSection() {
               </a>
               <a
                 href="#contact"
-                className="group inline-flex items-center justify-between gap-8 min-w-[156px] px-6 py-4 glass border border-cyan-400/30 text-white font-semibold text-sm transition-all duration-300 hover:border-cyan-400/60 hover:bg-cyan-500/10 hover:shadow-[0_0_25px_rgba(34,211,238,0.2)] hover:translate-y-[-1px] active:scale-[0.98]"
+                className="group inline-flex items-center justify-between gap-7 min-w-[160px] px-6 py-3.5 rounded-xl bg-white/[0.04] backdrop-blur-xl border border-white/15 text-white font-semibold text-sm transition-all duration-300 hover:border-cyan-400/50 hover:bg-cyan-500/10 hover:shadow-[0_0_28px_rgba(34,211,238,0.18)] hover:-translate-y-0.5 active:scale-[0.98]"
               >
                 <span>Contact</span>
                 <span

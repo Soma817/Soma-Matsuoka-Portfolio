@@ -8,7 +8,7 @@ export default async function BlogPreviewSection() {
   return (
     <section
       id="blog"
-      className="relative px-6 sm:px-10 lg:px-14 py-14 sm:py-16 border-t border-white/[0.06] overflow-hidden"
+      className="relative px-6 sm:px-10 lg:px-14 py-20 sm:py-24 border-t border-white/[0.06] overflow-hidden"
     >
       {/* Decorative background index number */}
       <div
