@@ -14,7 +14,7 @@ export default function HeroSection() {
 
       <div className="relative z-10 w-full max-w-[1440px] mx-auto flex-1 flex flex-col justify-between gap-12 sm:gap-16">
         {/* Top Eyebrow + Massive Display Title */}
-        <div className="space-y-6 sm:space-y-8 pt-2 sm:pt-4">
+        <div className="space-y-14 sm:space-y-16 pt-2 sm:pt-4">
           <ScrollReveal>
             <div className="inline-flex items-center gap-4 text-[11px] sm:text-xs font-mono tracking-[0.22em] text-zinc-400 uppercase">
               <span
@@ -27,7 +27,7 @@ export default function HeroSection() {
 
           <ScrollReveal delay={100}>
             <h1 className="font-black uppercase leading-[0.86] tracking-[-0.04em] select-none">
-              <span className="block text-white drop-shadow-sm text-[clamp(4.2rem,15vw,13.5rem)]">
+              <span className="block text-white drop-shadow-sm text-[clamp(3.2rem,12.2vw,11.2rem)]">
                 Soma
               </span>
               <span className="inline-flex items-baseline flex-wrap">
