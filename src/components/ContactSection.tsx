@@ -85,7 +85,7 @@ export default function ContactSection() {
   return (
     <section
       id="contact"
-      className="relative py-20 sm:py-24 px-6 sm:px-10 lg:px-14 border-t border-white/[0.06] overflow-hidden"
+      className="relative py-20 sm:py-24 px-6 sm:px-10 lg:px-14 overflow-hidden"
     >
       {/* Background Glow */}
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[780px] h-[380px] bg-gradient-to-t from-purple-600/15 via-blue-600/10 to-transparent rounded-full blur-[150px] pointer-events-none" />

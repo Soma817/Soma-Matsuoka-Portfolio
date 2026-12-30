@@ -47,7 +47,6 @@ export default function Header() {
     >
       <div className="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-14 py-4 flex items-center justify-between">
         <Link href="/" className="text-lg font-black tracking-tight group inline-flex items-center gap-2">
-          <span className="w-2 h-2 bg-gradient-to-br from-blue-500 via-indigo-500 to-cyan-400 transition-transform duration-300 group-hover:scale-125" />
           <span className="gradient-text">SOMA MATSUOKA</span>
         </Link>
 

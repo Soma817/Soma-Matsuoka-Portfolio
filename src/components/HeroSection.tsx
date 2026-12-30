@@ -52,7 +52,7 @@ export default function HeroSection() {
                 <span className="gradient-text">real experiences.</span>
               </p>
               <p className="text-[15px] sm:text-base text-zinc-300 leading-relaxed font-normal tracking-tight">
-                アイデアを、生きた体験に。
+                アイデアを、心を動かす体験へ。
               </p>
             </div>
 

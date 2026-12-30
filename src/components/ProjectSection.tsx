@@ -21,7 +21,7 @@ const projects: ProjectItem[] = [
   {
     slug: "26nagatsuki-fes",
     index: "01",
-    badge: "滝学園 創立100周年記念 長月祭公式アプリ",
+    badge: "滝学園 創立100周年記念 長月祭公式Webアプリ",
     title: "滝学園 長月祭2026 公式Webアプリ",
     subtitle: "テーマ: 「Next Prologue」",
     description:
@@ -41,7 +41,7 @@ export default function ProjectSection() {
   return (
     <section
       id="project"
-      className="relative py-20 sm:py-24 px-6 sm:px-10 lg:px-14 border-t border-white/[0.06] overflow-hidden"
+      className="relative py-20 sm:py-24 px-6 sm:px-10 lg:px-14 overflow-hidden"
     >
       {/* Decorative background index number */}
       <div

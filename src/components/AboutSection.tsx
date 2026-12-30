@@ -48,7 +48,7 @@ export default function AboutSection() {
   return (
     <section
       id="about"
-      className="relative py-20 sm:py-24 px-6 sm:px-10 lg:px-14 border-t border-white/[0.06] overflow-hidden"
+      className="relative -mt-px border-t-0 py-20 sm:py-24 px-6 sm:px-10 lg:px-14 overflow-hidden"
     >
       {/* Decorative background index number */}
       <div
