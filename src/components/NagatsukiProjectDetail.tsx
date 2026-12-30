@@ -91,7 +91,7 @@ export default function NagatsukiProjectDetail() {
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-400/20 text-blue-300 text-xs font-semibold">
                 <span className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse" />
-                滝学園 創立100周年記念 文化祭公式アプリ
+                滝学園 創立100周年記念 長月祭公式Webアプリ
               </div>
               <div className="text-xs font-mono text-zinc-400 bg-white/[0.03] px-3 py-1 rounded-full border border-white/5">
                 Role: 開発責任者 / 先進技術研究部 部長 (7名体制)
@@ -331,7 +331,7 @@ export default function NagatsukiProjectDetail() {
                   <div className="grid sm:grid-cols-3 gap-3 pt-1 text-xs">
                     <div className="p-3 rounded-xl bg-white/[0.02] border border-white/5 space-y-1">
                       <span className="text-purple-300 font-bold">企画・折衝・要件定義</span>
-                      <p className="text-zinc-400">学校教職員・生徒会・文化祭実行委員会との仕様協議、ロードマップ策定、チームタスク配分</p>
+                      <p className="text-zinc-400">学校教職員・生徒会・長月祭実行委員会との仕様協議、ロードマップ策定、チームタスク配分</p>
                     </div>
                     <div className="p-3 rounded-xl bg-white/[0.02] border border-white/5 space-y-1">
                       <span className="text-cyan-300 font-bold">システム設計 &amp; コア実装</span>
@@ -416,7 +416,7 @@ export default function NagatsukiProjectDetail() {
                         <span className="text-cyan-400">◆</span> 近隣地域への配慮と安全対策のUI実装
                       </div>
                       <p className="text-zinc-400 text-xs leading-relaxed">
-                        近隣商業施設への無断駐車対策として、スクールバス時刻表の目立つ配置と注意事項の強調アラートモーダルを導入し、地域と共生する文化祭運営に技術で貢献しました。
+                        近隣商業施設への無断駐車対策として、スクールバス時刻表の目立つ配置と注意事項の強調アラートモーダルを導入し、地域と共生する長月祭運営に技術で貢献しました。
                       </p>
                     </div>
                   </div>
@@ -565,7 +565,7 @@ export default function NagatsukiProjectDetail() {
 
                       <div className="p-4 rounded-xl bg-purple-500/5 border border-purple-500/20 space-y-2">
                         <div className="flex items-center justify-between text-xs font-mono text-purple-400 font-bold">
-                          <span>[OPERATOR] 文化祭実行委員会 / 教職員</span>
+                          <span>[OPERATOR] 長月祭実行委員会 / 教職員</span>
                           <span className="text-[10px] px-2 py-0.5 rounded bg-purple-500/10">Management</span>
                         </div>
                         <div className="text-xs text-zinc-300">
@@ -696,7 +696,7 @@ export default function NagatsukiProjectDetail() {
                       来場者・生徒アンケート 意見総括
                     </h3>
                     <p className="mt-2 max-w-3xl text-xs leading-relaxed text-zinc-400 sm:text-sm">
-                      文化祭後に実施したアンケート（全1,396件の回答・自由記述227件）に寄せられたすべての声を網羅的に分類・整理し、プロダクトの評価と次期に向けた改善課題を抽出しました。
+                      長月祭後に実施したアンケート（全1,396件の回答・自由記述227件）に寄せられたすべての声を網羅的に分類・整理し、プロダクトの評価と次期に向けた改善課題を抽出しました。
                     </p>
                   </div>
 
@@ -812,7 +812,7 @@ export default function NagatsukiProjectDetail() {
                     <div className="text-emerald-400 font-bold text-xs uppercase tracking-wider">チーム統括・折衝</div>
                     <h4 className="text-white font-bold text-base">実行委員会・教員との円滑な連携</h4>
                     <p className="text-zinc-400 text-xs leading-relaxed">
-                      先進技術研究部の開発陣（7名）と生徒会・文化祭実行委員会・教職員の間に入り、仕様要件の策定・スケジュール管理・テスト運用を主導。
+                      先進技術研究部の開発陣（7名）と生徒会・長月祭実行委員会・教職員の間に入り、仕様要件の策定・スケジュール管理・テスト運用を主導。
                     </p>
                   </div>
 

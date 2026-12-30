@@ -21,11 +21,11 @@ const projects: ProjectItem[] = [
   {
     slug: "26nagatsuki-fes",
     index: "01",
-    badge: "滝学園 創立100周年記念 文化祭公式アプリ",
+    badge: "滝学園 創立100周年記念 長月祭公式アプリ",
     title: "滝学園 長月祭2026 公式Webアプリ",
     subtitle: "テーマ: 「Next Prologue」",
     description:
-      "React 19 × Vite × PWA による14画面構成の文化祭公式Webアプリ。混雑度投票・緊急お知らせ・落とし物速報などのGAS連携リアルタイム配信と、回線不安定時に備えたフォールバック設計を実装。7名体制の開発責任者として設計から当日運用まで統括。",
+      "React 19 × Vite × PWA による14画面構成の長月祭公式Webアプリ。混雑度投票・緊急お知らせ・落とし物速報などのGAS連携リアルタイム配信と、回線不安定時に備えたフォールバック設計を実装。7名体制の開発責任者として設計から当日運用まで統括。",
     role: "開発責任者 / 先進技術研究部 部長 (7名体制)",
     icon: logo100th.src,
     tags: ["React 19", "Vite", "TypeScript", "PWA", "GAS API", "Tailwind CSS"],

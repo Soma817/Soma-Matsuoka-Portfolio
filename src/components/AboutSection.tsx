@@ -4,14 +4,6 @@ import ScrollReveal from "./ScrollReveal";
 
 const timelineEvents = [
   {
-    period: "2009.08",
-    title: "愛知県生まれ",
-    badge: "Origin",
-    accent: "text-blue-300 border-blue-500/25 bg-blue-500/10",
-    description: "滝学園 高校2年生。",
-    highlights: ["ものづくりへの関心の原点"],
-  },
-  {
     period: "2022.04 — 2025.03",
     title: "滝学園 先進技術研究部 入部・ドローン探究",
     badge: "Hardware & Safety",
